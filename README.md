@@ -22,7 +22,7 @@ Ressources et outils de gestion pour les systèmes Atari.
 - `assets/` : emplacement de ressources (Autre)
 
 ## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+🚧 Ce dépôt ne contient pas d’émulateur. Le [tutoriel Stella](TUTORIEL.md) fournit un parcours pratique et sourcé pour l’Atari 2600 uniquement; les autres systèmes Atari demandent des références distinctes. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
 
 ## Classement et suivi
 
